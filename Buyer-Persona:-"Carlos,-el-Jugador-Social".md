@@ -1,14 +1,14 @@
 # Buyer Persona: "Carlos, el Jugador Social"
 ## Información básica:
-### Nombre: Carlos García
-### Edad: 28 años
-### Sexo: Masculino
-### Ubicación: Madrid, España
-### Nivel de estudios: Licenciado en diseño gráfico
-### Estado civil: Soltero
-### Ocupación: Diseñador gráfico freelance
-### Tecnología: PC gaming con una Nintendo Switch, smartphone
-### Ingresos: Medio (entre 20,000 y 30,000 EUR anuales)
+Nombre: Carlos García
+Edad: 28 años
+Sexo: Masculino
+Ubicación: Madrid, España
+Nivel de estudios: Licenciado en diseño gráfico
+Estado civil: Soltero
+Ocupación: Diseñador gráfico freelance
+Tecnología: PC gaming con una Nintendo Switch, smartphone
+Ingresos: Medio (entre 20,000 y 30,000 EUR anuales)
 ## Comportamiento y hábitos:
 # Frecuencia de juego: Juega entre 2 y 5 veces a la semana, principalmente durante el fin de semana o en sesiones nocturnas tras terminar su trabajo.
 # Plataformas preferidas: Principalmente juega en su Nintendo Switch y en PC. Prefiere juegos que se pueden jugar tanto solo como en compañía.
