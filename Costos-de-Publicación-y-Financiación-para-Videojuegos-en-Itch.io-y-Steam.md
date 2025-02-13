@@ -10,7 +10,7 @@
 ## Ideas para Obtener Financiación
 
 1. **Crowdfunding**
-   - Utilizar plataformas como Kickstarter o Indiegogo para recaudar fondos directamente de los jugadores interesados en el proyecto. Fuente: [Reddit](https://www.reddit.com)
+   - Utilizar plataformas como Kickstarter o Indiegogo para recaudar fondos directamente de los jugadores interesados en el proyecto.
 
 2. **Inversión Personal**
    - Destinar recursos propios al proyecto, lo que puede implicar un mayor riesgo pero también un control total sobre el desarrollo.
@@ -19,13 +19,13 @@
    - Obtener apoyo financiero de personas cercanas, asegurándose de establecer acuerdos claros para evitar conflictos.
 
 4. **Acuerdos de Publicación**
-   - Colaborar con editoras que proporcionen financiación a cambio de una parte de los ingresos o derechos sobre el juego. Fuente: [Reddit](https://www.reddit.com)
+   - Colaborar con editoras que proporcionen financiación a cambio de una parte de los ingresos o derechos sobre el juego.
 
 5. **Subvenciones y Ayudas Públicas**
-   - Explorar programas gubernamentales o de instituciones que ofrezcan apoyo financiero a proyectos de desarrollo de videojuegos. Fuente: [Cultura.gob.es](https://www.cultura.gob.es)
+   - Explorar programas gubernamentales o de instituciones que ofrezcan apoyo financiero a proyectos de desarrollo de videojuegos.
 
 6. **Préstamos y Créditos**
-   - Solicitar préstamos específicos para la industria del videojuego, como los ofrecidos por entidades como ENISA. Fuente: [Cultura.gob.es](https://www.cultura.gob.es)
+   - Solicitar préstamos específicos para la industria del videojuego, como los ofrecidos por entidades como ENISA.
 
 7. **Programas de Incubadoras y Aceleradoras**
    - Participar en programas que brindan financiación, mentoría y recursos a estudios de desarrollo de videojuegos.
