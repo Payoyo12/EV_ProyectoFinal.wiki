@@ -1,5 +1,5 @@
 
-### Pitch del juego – Puente Inestable
+# Pitch del juego – Puente Inestable
 ## Concepto básico
 "Puente Inestable" es un juego cooperativo donde los jugadores deben atravesar juntos un puente colgante que se tambalea según el peso y la distribución de los personajes. La clave del éxito es la coordinación y el trabajo en equipo para mantener el equilibrio y llegar al otro lado sin que el puente colapse.
 
