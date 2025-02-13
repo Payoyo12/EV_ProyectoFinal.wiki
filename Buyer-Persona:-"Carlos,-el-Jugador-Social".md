@@ -1,6 +1,6 @@
-Buyer Persona: "Carlos, el Jugador Social" 
+# Buyer Persona: "Carlos, el Jugador Social" 
 
-Información básica: 
+## Información básica: 
 
 Nombre: Carlos García 
 
@@ -20,7 +20,7 @@ Tecnología: PC gaming con una Nintendo Switch, smartphone
 
 Ingresos: Medio (entre 20,000 y 30,000 EUR anuales) 
 
-Comportamiento y hábitos: 
+## Comportamiento y hábitos: 
 
 Frecuencia de juego: Juega entre 2 y 5 veces a la semana, principalmente durante el fin de semana o en sesiones nocturnas tras terminar su trabajo. 
 
@@ -32,7 +32,7 @@ Estilo de juego: Carlos disfruta de los juegos casuales, pero busca experiencias
 
 Comportamiento en redes sociales: Activo en Twitter e Instagram, sigue a streamers y creadores de contenido que juegan títulos cooperativos. Le gusta compartir capturas de pantalla y vídeos de sus sesiones de juego con amigos. 
 
-Objetivos: 
+## Objetivos: 
 
 Buscando diversión rápida: Quiere juegos que sean fáciles de empezar y disfrutar, sin necesidad de largas sesiones de aprendizaje. Prefiere juegos accesibles con partidas rápidas. 
 
@@ -40,7 +40,7 @@ Conexión social: Busca experiencias de juego en las que pueda conectar con amig
 
 Diversión y reto equilibrados: Le atraen los juegos que ofrecen un buen balance entre diversión y desafío. No busca juegos excesivamente competitivos, sino algo que pueda disfrutar en grupo. 
 
-Frustraciones: 
+## Frustraciones: 
 
 Juegos demasiado complejos: No le gustan los juegos que requieren demasiada inversión de tiempo para entender las mecánicas o que tienen tutoriales largos. 
 
@@ -48,7 +48,7 @@ Juegos competitivos o estresantes: Prefiere evitar juegos que generen mucha tens
 
 Juegos con poca interacción social: Le desagradan los juegos donde no hay espacio para compartir y colaborar con otros jugadores. 
 
-Cómo Puente Inestable satisface sus necesidades: 
+## Cómo Puente Inestable satisface sus necesidades: 
 
 Mecánicas sencillas: Con controles fáciles de aprender y una jugabilidad centrada en la cooperación, "Puente Inestable" es perfecto para Carlos, quien busca juegos rápidos y accesibles para disfrutar con amigos. 
 
@@ -56,7 +56,7 @@ Multijugador local y online: La opción de jugar tanto en modo local como en lí
 
 Desafío divertido y accesible: El juego ofrece un reto cooperativo sin ser demasiado estresante, lo cual se ajusta perfectamente a su preferencia por experiencias de juego entretenidas y menos competitivas. 
 
-Citas que podrían reflejar su personalidad: 
+## Citas que podrían reflejar su personalidad: 
 
 "Me encanta jugar con amigos después del trabajo, siempre busco juegos divertidos y relajados." 
 
